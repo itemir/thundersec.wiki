@@ -2,9 +2,27 @@
 
 ##Installation from Mozilla Add-ons Page
 
-We are working to make ThunderSec available from the Mozilla Add-ons for Thunderbird website; however, it is not currently available there. In the meantime, please use one of the following installation options to install the extension from GitHub.
+1. Open the Mozilla Add-ons page for ThunderSec at:
+
+    https://addons.mozilla.org/en-US/thunderbird/addon/thundersec/
+
+1. Click "Download Now" and save the XPI file to your computer.
+
+1. Launch Thunderbird.
+
+1. Open the "Thunderbird" menu which is typically located on the rightmost edge of the toolbar, then choose "Add-ons".
+
+1. Click the setting button, then choose "Install Add-on from File..."
+
+1. In the "Select add-on to install" window, navigate to and then select the recently download XPI file, then click "Open".
+
+1. Click "Install Now".
+
+1. Return the Thunderbird Add-ons screen, and ensure that the Thundersec add-on appears in the list and is enabled. 
 
 ##Installation Using a Zipfile from Github
+
+This procedure will install the most recent, and possibly pre-release, version of ThunderSec.
 
 1. Exit Thunderbird if it is running.
 
@@ -27,6 +45,8 @@ We are working to make ThunderSec available from the Mozilla Add-ons for Thunder
 1. Some versions of Thunderbird may prompt you to "Allow this installation" when launching Thunderbird. If that happens, check the "Allow this installation" checkbox and click "Continue" then "Restart Thunderbird".
 
 ##Installation Using git from Github
+
+This procedure will install the most recent, and possibly pre-release, version of ThunderSec.
 
 1. Exit Thunderbird if it is running.
 
